@@ -1,0 +1,34 @@
+project_id: NCHU_5090_A03
+task_id: T09
+order_date: '2026-11-25'
+status: FROZEN_BY_DIRECTOR_A5_A6
+approval: ONE_TIME_SPH_AND_GEORGIA_TEST_OPENING
+cohorts: [SPH, GEORGIA]
+original_lsas_arm: READ_ONLY_T05
+models: [M1, M2, M3]
+source_logit: Mk_AF_logit
+preprocessing: FROZEN_T08
+recalibration: FROZEN_T05
+bootstrap_replicates: 2000
+bootstrap_seed: 20261120
+budget_seed: 20261121
+budget_repeats: 200
+budget_sizes: [50, 100, 200, 500]
+bootstrap_ci_percent: 95
+bootstrap_percentile_method: linear
+bootstrap_max_invalid_fraction: 0.01
+h2_primary: M3.E
+h2_variance: bootstrap_sample_variance_ddof_1
+h2_model: DerSimonian_Laird_random_effects_inverse_variance
+h2_random_effect_ci: two_sided_95_percent_normal
+h2_prediction_interval: two_sided_95_percent_t_df_k_minus_2
+h2_sensitivity: [LSAS, SPH]
+h2_fixed_effect: supplementary
+h1_multiplicity: unadjusted_per_cohort
+h2_confirmatory: single_extension_claim
+source_only: true
+sex_subgroups: exploratory
+no_test_reopening: true
+mimic: forbidden
+expected_test_counts: {SPH: 12256, GEORGIA: 5021}
+expected_t08_manifest_sha256: e487cbd3616b2b5c5892bfb6481790cd817986780355cb4470dd3d429f763a97

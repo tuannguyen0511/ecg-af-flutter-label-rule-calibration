@@ -1,0 +1,36 @@
+{
+  "determinism": "20/20 byte-identical",
+  "failures": {
+    "0": {
+      "N": 1347,
+      "fail": 8,
+      "filled_records": 0,
+      "reasons": {
+        "QRS_LT4_OR_DETECTION_FAILED": 8
+      },
+      "valid": 1339
+    },
+    "1": {
+      "N": 51,
+      "fail": 0,
+      "filled_records": 0,
+      "reasons": {},
+      "valid": 51
+    }
+  },
+  "full": {
+    "auc": 0.8920763226874021,
+    "bootstrap_invalid": 0,
+    "bootstrap_requested": 2000,
+    "bootstrap_valid": 2000,
+    "ci95": [
+      0.804446120093065,
+      0.9537296137306449
+    ],
+    "n": 1390,
+    "n_clusters": 1131,
+    "n_positive": 51
+  },
+  "rr_auc": 0.8350978927792178,
+  "spectral_auc": 0.727701386753357
+}

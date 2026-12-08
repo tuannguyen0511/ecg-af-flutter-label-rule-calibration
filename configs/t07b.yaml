@@ -1,0 +1,28 @@
+project_id: NCHU_5090_A03
+task_id: T07b
+network_downloads: FORBIDDEN
+models: FORBIDDEN
+splits: FORBIDDEN
+frozen_t07_manifest_sha256: 411232628e8ef83afe9cfa51fd769822b4e4db683146c21c4f6efc323ce79d66
+sph:
+  expected_records: 25770
+  probe_records: 3
+  min_readable_fraction: 0.99
+  expected_leads: 12
+  source_fs_hz: 500
+  flat_std_threshold_t03: 0.000001
+  clipping_minmax_fraction_t03: 0.01
+  raw_units_if_not_documented: UNITS_NOT_DOCUMENTED
+  no_unit_guess: true
+  preserve_raw_array: true
+  t01_digital_hash_integer_only: true
+mimic:
+  subject_pick: earliest_ecg_time_then_smallest_study_id
+  waveform_downloads: FORBIDDEN
+  bytes_without_size_manifest: NOT_AVAILABLE
+eligibility:
+  follow_t07_dedup_priority: true
+  qc_based_exclusion: false
+output:
+  deterministic_newline: LF
+  manifest: outputs/T07b/MANIFEST.sha256

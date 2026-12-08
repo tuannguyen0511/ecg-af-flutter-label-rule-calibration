@@ -1,0 +1,48 @@
+{
+  "task": "T13",
+  "status": "EXPLORATORY",
+  "fs": 500,
+  "n_samples": 5000,
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "gate_auc": 0.8,
+  "bootstrap": 2000,
+  "seed": 20261130,
+  "features": [
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f6"
+  ],
+  "bandpass_hz": [
+    0.5,
+    40
+  ],
+  "filter_order": 3,
+  "fiducial_radius_samples": 30,
+  "pre_samples": 50,
+  "post_max_samples": 225,
+  "post_rr_fraction": 0.7,
+  "blend_samples": 10,
+  "nfft": 16384,
+  "spectral_band_hz": [
+    3,
+    12
+  ],
+  "concentration_halfwidth_hz": 0.5,
+  "max_nonfinite_fraction": 0.05,
+  "positive": "AFL",
+  "fit": "unpenalized_LBFGS_max_iter_10000",
+  "stage2_refit": false
+}

@@ -1,0 +1,27 @@
+{
+  "allowed_read_attempts": 13768,
+  "code_sha256": "6c4e71a485c995ac48ef01a236b8fe915f71e779d96638d9c50f85a0df3fd367",
+  "denied_attempts": 0,
+  "dependencies": {
+    "<PROJECT_ROOT>\\configs\\t13.yaml": "4a8265eedd0eabb84c255cd6bbef77591aa9ed9c4d55018a813f505511b43026",
+    "<PROJECT_ROOT>\\outputs\\T03\\MANIFEST.sha256": "e822ef4277bc437b63f180704cb6f05502b8f290d6b3847b83872b2502bc0706",
+    "<PROJECT_ROOT>\\outputs\\T03\\ptbxl_labels.csv": "79bb1df5fb745f9a70e12c4c6c466b30002b23fe36f95d7b49d2aeadd60e5533",
+    "<PROJECT_ROOT>\\outputs\\T04\\MANIFEST.sha256": "0df8f107f572e215fc89e52f49865166d1009deb1ba223c19e80bb92ebe87edb",
+    "<PROJECT_ROOT>\\outputs\\T04\\a4_split_manifest.csv": "329b09a5c169b555ace133589abf4b0d36cf6754cfb7fb00cc06f8e5a1d667bf",
+    "<PROJECT_ROOT>\\outputs\\T04\\scores_lsas_audit.csv": "509e0a1ed8be47f7d8704452845c0efe99b25d1e59d31dfd43b8bf8fb66fee84",
+    "<PROJECT_ROOT>\\outputs\\T04\\scores_lsas_calibration.csv": "a767ee9dd4abe459dabde282e122a1daf8cdab5161abdddd501c11ad967449cc",
+    "<PROJECT_ROOT>\\src\\t04_common.py": "386b1b9a94eabc35a3f96f8876afa19e5a6c51a7e67e4202c116f36db6985a63",
+    "<PROJECT_ROOT>\\src\\t04_signal.py": "1d6d17887919ed9454790fd85e5fccd2ce2134c660826a15668b120360f1c624",
+    "<PROJECT_ROOT>\\src\\t10c0_preview.py": "2ab5ceb1376c26a8b839a53c2d68b9b415edf20286b26890eb272919720c4925",
+    "<PROJECT_ROOT>\\src\\t10c_stage.py": "67bcedb4bc7917df031cdd9453819dc86e77c9796499edd62dfff2ff1830f5a4",
+    "<PROJECT_ROOT>\\src\\t13_features.py": "c695f5578057b952d025e22ac94365ab44621c792d9afe07eef9c3551f87643c",
+    "<PROJECT_ROOT>\\src\\t13_io.py": "a30dbd8130756064591fe61384efdeb9c4526bcb87e809532cade7522ceae2a0",
+    "<PROJECT_ROOT>\\src\\t13_run.py": "2eb377affbbc5d043060339481d4dbcebf8b04174a3840ecb339a6c21304099e",
+    "<PROJECT_ROOT>\\src\\t13_stats.py": "ef60c163ffc4becc14adfc9430a937d915a39cf2235beb6dbe10e9e289e6e8e9",
+    "<PROJECT_ROOT>\\tests\\test_t13.py": "ef06e7e97de0092b6d671d6a9df8b35ed59072ad95e3344ec8cbbf50657f6454",
+    "<PROJECT_ROOT>\\..\\Shared_Data\\raw\\PTB-XL_v1.0.3\\ptb-xl-a-large-publicly-available-electrocardiography-dataset-1.0.3\\ptbxl_database.csv": "7600de9c1b27d181d850b3c6038a35d7c3ddb6bb33b702e3a20252a6859d216b"
+  },
+  "forbidden_waveform_reads": 0,
+  "lsas_started": true,
+  "status": "T13_PASS"
+}

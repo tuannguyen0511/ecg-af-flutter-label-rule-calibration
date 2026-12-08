@@ -1,0 +1,11 @@
+project_id: NCHU_5090_A03
+task_id: T12A
+authorized_mimic_test_once: true
+bootstrap: 2000
+bootstrap_seed: 20261120
+budget_seed: 20261121
+budget_repeats: 200
+batch_size: 64
+cal_n: 80634
+test_n: 80636
+other_target_access: false

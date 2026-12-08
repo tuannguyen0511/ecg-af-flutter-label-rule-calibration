@@ -1,0 +1,14 @@
+{
+  "project": "NCHU_5090_A03",
+  "task": "T14",
+  "status": "EXPLORATORY",
+  "reproduction_absolute_tolerance": 1e-09,
+  "method": "frozen_t09_pool.dl",
+  "k2_heterogeneity": "NA",
+  "m4_m5_pooling_cohorts": [
+    "LSAS",
+    "SPH",
+    "GEORGIA"
+  ],
+  "a10_sha256_normalized": "91817403f71215e428c6fec1fb1eac4ce7b3be821565eebfacc7a8c1e419d0c1"
+}

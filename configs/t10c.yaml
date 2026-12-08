@@ -1,0 +1,16 @@
+{
+  "project_id": "NCHU_5090_A03",
+  "task_id": "T10C",
+  "phase": "P5_RENDER_STAGING_ONLY",
+  "seed": 20261128,
+  "groups": ["G2", "G3a", "G3b", "AF", "NEITHER"],
+  "counts": [50, 50, 50, 25, 25],
+  "candidate_order": "record_id_lexicographic",
+  "renderer": "T10C0_HF3",
+  "rhythm_leads": ["II", "V1"],
+  "page_mm": [297, 210],
+  "dpi": 300,
+  "speed_mm_s": 25,
+  "gain_mm_mV": 10,
+  "release_authorized": false
+}

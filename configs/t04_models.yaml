@@ -1,0 +1,51 @@
+# NCHU_5090_A03-T04. Only generated thresholds will be appended after fold 9.
+project_id: NCHU_5090_A03
+task_id: T04
+protocol: A1-A4
+split_seed: A03-G1-split-v2
+seed: 20261120
+benchmark_repo: https://github.com/helme/ecg_ptbxl_benchmarking
+benchmark_commit: cdbf4e66d7e57d9b6a2657b6024716212b8d0afa
+benchmark_architecture: xresnet1d101
+benchmark_backend: pure_pytorch_E1
+benchmark_source_file: code/models/xresnet1d.py
+benchmark_source_head: code/models/basic_conv1d.py
+benchmark_port_file: src/t04_xresnet1d.py
+benchmark_port_expected_parameters: 1806722
+benchmark_archive_sha256_receipt: cache/T04/upstream/ecg_ptbxl_benchmarking/T04_ARCHIVE_SHA256.txt
+benchmark_input_channels: 12
+benchmark_num_classes: 2
+sample_rate_hz: 500
+duration_seconds: 10
+lead_count: 12
+train_folds: [1,2,3,4,5,6,7,8]
+selection_fold: 9
+single_test_fold: 10
+scaler_fitted_on: PTB-XL-folds-1-to-8-only
+m1: LogisticRegression_medianHR_C1_L2
+m2: LogisticRegression_medianHR_sdRR_RMSSD_cvRR_QRSFailIndicator
+m2_c_grid: [0.01,0.1,1,10]
+m3_optimizer: Adam
+m3_lr_grid: [0.001,0.0003]
+m3_epochs_max: 40
+m3_patience: 5
+m3_batch_size: 64
+m3_loss: BCEWithLogitsLoss_summed_across_two_labels
+m3_selection_metric: fold9_AUPRC_AFIB
+bootstraps: 2000
+bootstrap_unit: patient_id
+threshold_selection: fold9_Youden_J
+threshold_status: locked
+
+m1_threshold_logit: -2.61969225980655
+m1_threshold_probability: 0.0678817628882333
+m1_selected_C: 1
+
+m2_threshold_logit: -2.58907314820269
+m2_threshold_probability: 0.0698449733340696
+m2_selected_C: 10
+
+m3_threshold_logit: -1.94530260562897
+m3_threshold_probability: 0.125066465202899
+m3_selected_lr: 0.001
+m3_selected_epochs: 5

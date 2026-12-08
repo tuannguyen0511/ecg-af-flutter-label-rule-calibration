@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the associated manuscript when available."
+title: "ECG AF/flutter label-rule calibration: code and aggregate results"
+type: software
+authors:
+  - name: "NCHU_5090_A03 contributors"
+version: "1.0.0"
+date-released: 2026-12-08
+license: MIT
+repository-code: https://github.com/tuannguyen0511/ecg-af-flutter-label-rule-calibration

@@ -1,0 +1,19 @@
+model,source,metric,estimate,ci_low,ci_high,n_records,n_patients,bootstrap_unit,bootstrap_seed,bootstrap_valid,bootstrap_invalid,threshold_logit,provenance,reference_row_json
+M4,PTBXL,AUROC_AF,0.9862150794875753,0.9749928900177821,0.9946460900473127,2198,1904,patient_id,20261120,2000,0,,T11D_SOURCE_TEST_ONCE,
+M4,PTBXL,AUPRC_AF,0.9002621722329818,0.842101585211915,0.9551420655060401,2198,1904,patient_id,20261120,2000,0,,T11D_SOURCE_TEST_ONCE,
+M4,PTBXL,Brier_AF,0.01343176623338703,0.009619102221170753,0.01737569339267742,2198,1904,patient_id,20261120,2000,0,,T11D_SOURCE_TEST_ONCE,
+M4,PTBXL,Calibration_intercept_AF,0.6765136823408122,0.31803819326354715,1.0488291289970146,2198,1904,patient_id,20261120,2000,0,,T11D_SOURCE_TEST_ONCE,
+M4,PTBXL,Calibration_slope_AF,0.7875629553184044,0.6893084141307946,0.9624552099503962,2198,1904,patient_id,20261120,2000,0,,T11D_SOURCE_TEST_ONCE,
+M4,PTBXL,AUROC_AFLT,0.9317989176501271,0.8567752265324508,1.0,2198,1904,patient_id,20261120,1992,8,,T11D_SOURCE_TEST_ONCE,
+M5,PTBXL,AUROC_AF,0.9652595565159233,0.9480090653530978,0.9802750316144636,2198,1904,patient_id,20261120,2000,0,,T11D_SOURCE_TEST_ONCE,
+M5,PTBXL,AUPRC_AF,0.8165473325146868,0.7527912326927726,0.8740461777114503,2198,1904,patient_id,20261120,2000,0,,T11D_SOURCE_TEST_ONCE,
+M5,PTBXL,Brier_AF,0.025186383877679745,0.019448095739882983,0.031153104311470507,2198,1904,patient_id,20261120,2000,0,,T11D_SOURCE_TEST_ONCE,
+M5,PTBXL,Calibration_intercept_AF,0.5254830187820216,0.14786437294014693,0.9836123190562437,2198,1904,patient_id,20261120,2000,0,,T11D_SOURCE_TEST_ONCE,
+M5,PTBXL,Calibration_slope_AF,0.8492208146707939,0.744071454667177,0.9992548556342825,2198,1904,patient_id,20261120,2000,0,,T11D_SOURCE_TEST_ONCE,
+M5,PTBXL,AUROC_AFLT,0.9328421464432418,0.8449076318837941,1.0,2198,1904,patient_id,20261120,1992,8,,T11D_SOURCE_TEST_ONCE,
+M3,PTBXL,FROZEN_REFERENCE_ROW,,,,,,,,,,,outputs/T04/ptb_fold_metrics.csv,"{""bootstrap_invalid"": ""0"", ""bootstrap_resamples"": ""2000"", ""ci_high"": ""0.988425215973"", ""ci_low"": ""0.953280377469"", ""fold"": ""test"", ""metric"": ""AUROC"", ""model"": ""M3"", ""value"": ""0.972713124453""}"
+M3,PTBXL,FROZEN_REFERENCE_ROW,,,,,,,,,,,outputs/T04/ptb_fold_metrics.csv,"{""bootstrap_invalid"": ""0"", ""bootstrap_resamples"": ""2000"", ""ci_high"": ""0.922705091599"", ""ci_low"": ""0.83145845375"", ""fold"": ""test"", ""metric"": ""AUPRC"", ""model"": ""M3"", ""value"": ""0.878873602482""}"
+M3,PTBXL,FROZEN_REFERENCE_ROW,,,,,,,,,,,outputs/T04/ptb_fold_metrics.csv,"{""bootstrap_invalid"": ""0"", ""bootstrap_resamples"": ""2000"", ""ci_high"": ""0.0234025998141"", ""ci_low"": ""0.0141835379676"", ""fold"": ""test"", ""metric"": ""Brier"", ""model"": ""M3"", ""value"": ""0.0186765461639""}"
+M3,PTBXL,FROZEN_REFERENCE_ROW,,,,,,,,,,,outputs/T04/ptb_fold_metrics.csv,"{""bootstrap_invalid"": ""6"", ""bootstrap_resamples"": ""2000"", ""ci_high"": ""-0.0358792670726"", ""ci_low"": ""-0.674332946301"", ""fold"": ""test"", ""metric"": ""calibration_intercept"", ""model"": ""M3"", ""value"": ""-0.352681985233""}"
+M3,PTBXL,FROZEN_REFERENCE_ROW,,,,,,,,,,,outputs/T04/ptb_fold_metrics.csv,"{""bootstrap_invalid"": ""6"", ""bootstrap_resamples"": ""2000"", ""ci_high"": ""1.04609577261"", ""ci_low"": ""0.77340477772"", ""fold"": ""test"", ""metric"": ""calibration_slope"", ""model"": ""M3"", ""value"": ""0.879814331876""}"
+M3,PTBXL,FROZEN_REFERENCE_ROW,,,,,,,,,,,outputs/T04/ptb_fold_metrics.csv,"{""bootstrap_invalid"": ""8"", ""bootstrap_resamples"": ""2000"", ""ci_high"": ""1"", ""ci_low"": ""0.416272552755"", ""fold"": ""test"", ""metric"": ""AFLT_AUROC"", ""model"": ""M3"", ""value"": ""0.750277107648""}"

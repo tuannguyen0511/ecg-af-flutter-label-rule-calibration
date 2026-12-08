@@ -1,0 +1,13 @@
+{
+  "auc": 0.7756868223583856,
+  "bootstrap_invalid": 0,
+  "bootstrap_requested": 2000,
+  "bootstrap_valid": 2000,
+  "ci95": [
+    0.7325835943527058,
+    0.8158182582069795
+  ],
+  "n": 1102,
+  "n_clusters": 1102,
+  "n_positive": 221
+}

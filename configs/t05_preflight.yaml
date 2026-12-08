@@ -1,0 +1,10 @@
+# Informational pre-freeze only; NOT configs/t05_analysis.yaml.
+project_id: NCHU_5090_A03
+task_id: T05
+stage: PRE_FREEZE_ONLY
+read_test_waveforms: false
+read_test_labels: false
+read_test_score_rows: false
+write_freeze_receipt: false
+run_analysis: false
+status_after_execution: AWAIT_A5_SOURCE_REVIEW

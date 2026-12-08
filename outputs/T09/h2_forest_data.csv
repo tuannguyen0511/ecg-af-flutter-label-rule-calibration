@@ -1,0 +1,5 @@
+cohort,E,variance,standard_error,bootstrap_requested,bootstrap_valid,bootstrap_invalid,random_effect_weight,fixed_effect_weight,source_endpoint,source_bootstrap,ci_low_95,ci_high_95
+LSAS,0.00727506848025,1.23560247458195e-06,0.00111157657162336,2000,2000,0,0.299065783858792,0.0935371163201232,outputs/T05/primary_endpoint.csv,outputs/T05/bootstrap_replicates_m3.csv,NA,NA
+SPH,0.000754403278646,2.6607769464551e-07,0.000515827194557936,2000,1999,1,0.349813636334311,0.434364453376602,outputs/T09/sph_primary_endpoint.csv,outputs/T09/sph_bootstrap_replicates_m3.csv,NA,NA
+GEORGIA,0.0012256279003,2.44810583920304e-07,0.00049478337069904,2000,1999,1,0.351120579806898,0.472098430303275,outputs/T09/georgia_primary_endpoint.csv,outputs/T09/georgia_bootstrap_replicates_m3.csv,NA,NA
+POOLED_RANDOM_EFFECT,0.00286996779081889,NA,NA,NA,NA,NA,NA,NA,NA,NA,9.90703911672641e-05,0.00564086519047051

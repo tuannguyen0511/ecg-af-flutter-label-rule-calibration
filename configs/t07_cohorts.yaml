@@ -1,0 +1,48 @@
+project_id: NCHU_5090_A03
+task_id: T07
+protocol_status: DIRECTOR_ISSUED_2026_11_21
+source_sequence: [SPH, CinC2021, MIMIC_IV_ECG]
+network_tools: [curl.exe]
+allowed_source_domains: [api.figshare.com, ndownloader.figshare.com, springernature.figshare.com, physionet.org]
+SPH:
+  collection_doi: '10.6084/m9.figshare.c.5779802.v1'
+  collection_id: 5779802
+  age_rule: 'age >= 18, missing excluded from eligibility only'
+  code_field: AHA_Code
+  af_primary_statement: '50'
+  afl_primary_statement: '51'
+  validate_source_dictionary: true
+  required_metadata_files: [metadata.csv, code.csv]
+  archive_candidates: [records.tar, records.tar.gz]
+CinC2021:
+  version: 1.0.3
+  official_project_size: '12.6 GB uncompressed (entire challenge, not selected subsets)'
+  subfolders: [georgia, cpsc_2018, cpsc_2018_extra]
+  af_snomed: '164889003'
+  afl_snomed: '164890007'
+  dx_field: '#Dx'
+  official_sha256_sums: SHA256SUMS.txt
+MIMIC_IV_ECG:
+  version: '1.0'
+  files_only: [record_list.csv, machine_measurements.csv, machine_measurements_data_dictionary.csv, SHA256SUMS.txt, LICENSE.txt]
+  forbidden_files: ['*.dat', '*.hea', 'files/']
+  af_regex: '(?i)\batrial fibrillation\b'
+  afl_regex: '(?i)\batrial flutter\b'
+  ambiguous_regex: '(?i)\bfib(rillation)?[- /]?flutter\b'
+  ambiguous_tokens: ['AF', 'AFL']
+  label_arm: MACHINE_LABEL
+  no_waveform_hashing: true
+signal_fingerprint:
+  spec: 'A03-T01-RAW-DIGITAL-V1\x00 + shape uint64 little-endian + digital int64 little-endian C order'
+  reference: outputs/T01/raw_signal_sha256.csv
+  never_read_T01_raw: true
+  never_read_LSAS_or_PTB_test: true
+  no_models: true
+  no_splits: true
+integrity:
+  official_md5_when_available: true
+  official_sha256_when_available: true
+  locally_computed_sha256_always: true
+  immutable_downloads_after_checksum: true
+  deterministic_csv_newline: LF
+  manifest: outputs/T07/MANIFEST.sha256

@@ -1,0 +1,7 @@
+{
+  "cohort": "SPH",
+  "freeze_utc": "2026-11-25T11:44:40.861515+00:00",
+  "global_receipt_sha256": "07c19c07f85759a0d4519e091204591e262eba374a14c280c99ec9c99033e4d0",
+  "project_id": "NCHU_5090_A03",
+  "test_ids_sha256": "f57eae34e6851db9ba672d4dbe75ef51f9cc1b348139d5073fbb313fcb0dacfb"
+}

@@ -1,0 +1,66 @@
+# NCHU_5090_A03-T05 | Director approved Amendment A5, 2026-11-21
+project_id: NCHU_5090_A03
+task_id: T05
+amendment: A5
+amendment_authoritative_file: plan/AMENDMENT_A5_ANALYSIS_SPEC.md
+amendment_expected_sha256: 7834b6e7baf57bd52169b27d46239e6a89026649358abcc53681a8a840baa95b
+amendment_inline_fallback: configs/t05_A5_inline_spec.txt
+source_priority: authoritative_file_else_inline_message
+models: [M1, M2, M3]
+primary_model: M3
+model_score: Mk_AF_logit
+score_probability: sigmoid_raw_logit
+exclude_m3_aflt_output: true
+calibration_n_expected: 4895
+test_n_expected: 4895
+calibration_split: calibration
+test_split: test
+labels: [AF, ALL]
+label_AF_column: af_rule_AF
+label_ALL_column: af_rule_AFAFL
+unit_of_analysis: record_person
+recalibration: logistic_intercept_and_slope
+recalibration_penalty: null
+recalibration_solver: lbfgs
+recalibration_max_iter: 1000
+recalibration_tol: 1.0e-10
+null_recalibration: calibration_prevalence
+intercept_only_sensitivity: slope_one_offset
+four_cells: [AF_to_AF, AF_to_ALL, ALL_to_ALL, ALL_to_AF]
+primary_endpoint: E_equals_P_model_minus_P_null
+p_model_formula: Brier_AF_to_ALL_minus_Brier_ALL_to_ALL
+p_null_formula: Brier_q0AF_to_ALL_minus_Brier_q0ALL_to_ALL
+report_ratio: E_over_P_null
+confirmatory_rule: E_two_sided_percentile_CI_excludes_zero
+bootstrap_replicates: 2000
+bootstrap_seed: 20261120
+bootstrap_calibration_resample: n_with_replacement
+bootstrap_test_resample: n_with_replacement
+bootstrap_independent_sets: true
+bootstrap_shared_indices: true
+bootstrap_ci_percentiles: [2.5, 97.5]
+bootstrap_percentile_method: linear
+bootstrap_max_invalid_fraction: 0.01
+secondary_models: [M1, M2]
+between_model_pairs: [M3_minus_M1, M3_minus_M2]
+between_model_cells: [AF_to_AF, AF_to_ALL, ALL_to_ALL]
+calibration_on_test: intercept_slope_and_intercept_only_offset
+cell_auprc: average_precision_score_on_raw_logit
+cell_thresholds: locked_t04_mk_threshold_logit
+cell_afl_only_counts: positive_and_negative
+intercept_only_recalibration: true
+source_only: raw_probability_no_recalibration
+label_budgets: [50, 100, 200, 500]
+label_budget_repeats: 200
+label_budget_seed: 20261121
+label_budget_sampling: without_replacement
+label_budget_model: M3
+v1_consistency: delta_brier_afl_only_sum_1_minus_2p_over_N
+sex_groups: [Male, Female]
+sex_exploratory: true
+sex_section: primary_and_between_model
+calibration_bins: 10
+calibration_binning: equal_count
+calibration_plots: 4
+no_model_retraining: true
+no_test_rescoring_on_rerun: true

@@ -1,0 +1,4 @@
+cohort,lbfgs_fits,irls_fits,failed_fits,bootstrap_requested,bootstrap_invalid
+LSAS,16008,0,0,2000,0
+SPH,15970,38,0,2000,0
+GEORGIA,16008,0,0,2000,0

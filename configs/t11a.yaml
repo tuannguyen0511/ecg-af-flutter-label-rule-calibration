@@ -1,0 +1,14 @@
+project_id: NCHU_5090_A03
+task_id: T11A
+expected_subjects: 161352
+expected_files: 322704
+max_download_bytes: 40000000000
+minimum_free_multiplier: 3
+workers: 8
+retries: 5
+checksum_redownloads: 1
+split_salt: A03-EXT-MIMIC-v1
+calibration_batch_size: 64
+checkpoint_subjects: 2048
+seed: 20261120
+test_waveform_access_after_lock: false

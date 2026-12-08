@@ -1,0 +1,8 @@
+seed: 20261120
+batch_size: 64
+lr: [0.001, 0.0003]
+epochs: 40
+patience: 5
+bootstrap: 2000
+source_test: false
+target_test: false

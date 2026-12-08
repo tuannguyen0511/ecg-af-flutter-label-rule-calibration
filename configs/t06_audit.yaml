@@ -1,0 +1,30 @@
+# NCHU_5090_A03-T06. Presentation-only T05 and pre-specified A4 calibration/audit audit.
+project_id: NCHU_5090_A03
+task_id: T06
+protocol: A4_code_semantics_and_A5_frozen_presentation
+bootstrap_replicates: 2000
+bootstrap_seed: 20261122
+bootstrap_unit: individual_record_within_each_group
+bootstrap_ci: two_sided_percentile_2p5_97p5_method_linear
+score_inputs:
+  - outputs/T04/scores_lsas_calibration.csv
+  - outputs/T04/scores_lsas_audit.csv
+code_membership: outputs/T02/lsas_labels_v2.csv
+code_AF: '164889003'
+code_AFL: '164890007'
+groups:
+  G1: AF_only_batch_01_to_10_calibration
+  G2: AFL_code_164890007_batch_01_to_10_calibration
+  G3: AFL_code_164890007_batch_11_to_21_audit
+  G4: neither_batch_01_to_10_calibration
+  G5: neither_batch_11_to_46_audit
+auc_positive_group_first: true
+auc_AF_pairs: ['G1-G2', 'G1-G3', 'G2-G3', 'G3-G5']
+auc_AFLT_pairs: ['G2-G1', 'G2-G3']
+plot_dpi: 300
+T05_read_mode: frozen_statistic_CSVs_only_no_test_score_rows
+rounding:
+  brier_and_endpoints_significant_digits: 4
+  AUROC_AUPRC_slope_significant_digits: 3
+  count_fields: exact
+sources_frozen: true

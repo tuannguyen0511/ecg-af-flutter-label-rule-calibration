@@ -1,0 +1,13 @@
+# All path values below are relative to NCHU_5090_Research (research root).
+project_dir: NCHU_5090_A03
+shared_dir: Shared_Data
+ptb_zip: Shared_Data/zips/PTB-XL_v1.0.3.zip
+ptb_official_sums: Shared_Data/checksums/PTB-XL_v1.0.3.SHA256SUMS.source.txt
+ptb_zip_hash: Shared_Data/checksums/PTB-XL_v1.0.3.sha256
+ptb_raw: Shared_Data/raw/PTB-XL_v1.0.3
+lsas_zip: Shared_Data/zips/LSAS-ECG_ecg-arrhythmia_v1.0.0.zip
+lsas_official_sums: Shared_Data/checksums/LSAS-ECG_ecg-arrhythmia_v1.0.0.SHA256SUMS.source.txt
+lsas_zip_hash: Shared_Data/checksums/LSAS-ECG_ecg-arrhythmia_v1.0.0.sha256
+lsas_raw: Shared_Data/raw/LSAS-ECG_ecg-arrhythmia_v1.0.0
+outputs: NCHU_5090_A03/outputs/T01
+report: NCHU_5090_A03/reports/NCHU_5090_A03-T01_REPORT.md

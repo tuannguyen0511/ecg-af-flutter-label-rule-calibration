@@ -1,0 +1,15 @@
+frozen_source_hashes:
+  configs/t04_models.yaml: 62393365746d4ea4af7d9e124eb296ca880791d1fcd3b8acf2704daf24f4a99b
+  configs/t04_requirements.lock.txt: 97d34cd3d6cd6bb59b31f8356662d8c4c22f590b133f53c6eadfc23aa2294b93
+  src/t03_cohort_lock.py: f23feeb3d9a06e2d5a924d51781d98c44e4d7bd9b498b0c45184947e71727191
+  src/t04_common.py: 386b1b9a94eabc35a3f96f8876afa19e5a6c51a7e67e4202c116f36db6985a63
+  src/t04_e1_support.py: b6076a3dd8d05006ac7d5376e7817ee6dc03e47fe69d63ec2091bca552ed53ee
+  src/t04_model.py: 0951a3c8a381600a213c3f8650a0abc999b5220370ffaa30db83e5d058bcdf55
+  src/t04_signal.py: 1d6d17887919ed9454790fd85e5fccd2ce2134c660826a15668b120360f1c624
+  src/t04_xresnet1d.py: a0d8b6cfa5e9e91b05ff0ecee1de724af50b3f245b0ac8dae27c39424d0053e5
+  src/t07_common.py: ce5830a21653d77c3a44cb12ec020ffe710021c3b647a42c670fedfc8d8980a6
+  src/t07_labels.py: a7cff10715b7a7883f3f888adaf682cd962fdbcd8cb248161e112948a8da192a
+  src/t07b_common.py: ffc467a5b0f77445a3b3bb7ad73c591e9f67df7257fff3128b9f0159696ae455
+  src/t07b_sph.py: a17b306133d4b99792a26a318a71c6a1f1bc7ec7992aae595c66a0254ba25476
+project_id: NCHU_5090_A03
+task_id: T08

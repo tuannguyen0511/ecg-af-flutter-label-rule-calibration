@@ -1,0 +1,6 @@
+seed: 20261120
+internal_test_open: false
+batch_size: 64
+lr: [0.001, 0.0003]
+epochs: 40
+patience: 5

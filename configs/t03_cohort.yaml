@@ -1,0 +1,16 @@
+# NCHU_5090_A03-T03 locked, reference-only parameters. All paths relative to NCHU_5090_A03.
+project_id: NCHU_5090_A03
+task_id: T03
+input_t01: outputs/T01
+input_t02: outputs/T02
+output_t03: outputs/T03
+split_seed: A03-G1-split-v1
+split_fraction: 0.5
+primary_age_status: age_ge_18
+exclude_unreadable: true
+exclude_exact_duplicates: true
+flat_std_threshold_physical: 1e-6
+clipping_minmax_fraction: 0.01
+expected_primary_n: 42879
+expected_primary_af_only: 1764
+expected_primary_afl_only: 7994

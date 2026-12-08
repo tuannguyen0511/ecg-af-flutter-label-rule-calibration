@@ -1,0 +1,18 @@
+{
+  "project_id": "NCHU_5090_A03",
+  "task_id": "T12B",
+  "authorized_secondary_cohorts": [
+    "LSAS",
+    "SPH",
+    "GEORGIA"
+  ],
+  "models": [
+    "M4",
+    "M5",
+    "M3-CPSC"
+  ],
+  "bootstrap": 2000,
+  "bootstrap_seed": 20261120,
+  "batch_size": 64,
+  "mimic_waveform_access": false
+}

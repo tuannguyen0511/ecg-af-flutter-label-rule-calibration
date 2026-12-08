@@ -1,0 +1,2 @@
+analysis,k,pooled_E,ci_low_95,ci_high_95,tau2,I2_percent,Q,df_Q,prediction_low_95,prediction_high_95,prediction_df,fixed_effect_E,fixed_ci_low_95,fixed_ci_high_95,h2_ci_excludes_zero
+LSAS_SPH_ONLY,2,0.00394039340441202,-0.00244807962305246,0.0103288664318765,2.05086972510909e-05,96.4682200145874,28.3143345318886,1,NA,NA,NA,0.00190977817135073,0.000992707113870255,0.00282684922883121,False

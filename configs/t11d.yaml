@@ -1,0 +1,6 @@
+cpsc_bootstrap_seed: 20261130
+ptb_bootstrap_seed: 20261120
+bootstrap: 2000
+batch_size: 64
+source_test_authorized: true
+target_test_authorized: false

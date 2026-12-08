@@ -1,0 +1,9 @@
+rule,n_removed,n_remaining
+initial,0,161352
+readable,0,161352
+12_leads,0,161352
+500_Hz,0,161352
+native_duration_ge_10_s,0,161352
+exclude_ambiguous_T07_study_id,0,161352
+exclude_machine_label_unreadable,0,161352
+exclude_all_exact_duplicate_members,82,161270

@@ -1,0 +1,7 @@
+{
+  "cohort": "GEORGIA",
+  "freeze_utc": "2026-11-25T11:44:40.861515+00:00",
+  "global_receipt_sha256": "07c19c07f85759a0d4519e091204591e262eba374a14c280c99ec9c99033e4d0",
+  "project_id": "NCHU_5090_A03",
+  "test_ids_sha256": "c3262dcb318787491b48247421a2d15565856d0c84cf90d0dff66c75c98d53b8"
+}

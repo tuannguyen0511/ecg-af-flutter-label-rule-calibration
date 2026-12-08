@@ -1,0 +1,14 @@
+{
+  "calibration_id_sha256": "4c235e57cf4a706b253cd439b6364a6240e70e8c2fb32ca7ee508bf070587919",
+  "digital_hash_inventory_sha256": "2c69e5bd95bf8dac53efae67f4fc56f91922ef568faf6c20efae79e74b71610f",
+  "flow_sha256": "64f908f235a532ba337801808e7984f33e86f6d08585df90c83e3384d30c8ef8",
+  "input_receipt_sha256": "e1fc58876ddc4c9a817f9986429ec65af4bbad9777cd52f7caf5b78c54993a80",
+  "locked_utc": "2026-11-28T05:34:06.226914+00:00",
+  "p_null_sha256": "a5fc87b2cff599292d6c8f5867da0802cb8aa6925abfdb105dd836fe0a35fd46",
+  "project_id": "NCHU_5090_A03",
+  "split_counts_sha256": "eb5b15d8113ba579b584be722f207b7e1babaebe84c81c41a46bd42381854b77",
+  "split_sha256": "02dbfd073a4e17714f1645e51911e29d0f3bfebb375026d16ac6647294ffbc91",
+  "task_id": "T11A",
+  "test_id_sha256": "79704f9c4a66a03b7b01d68f0f826a63e0482aaa580a7cda388dbe5b1d9989f0",
+  "test_opened": false
+}

@@ -1,0 +1,2 @@
+model,N_test,N_AFL_only,delta_formula,delta_observed,absolute_difference
+M3,12256,41,-0.000465371704194,-0.000465371704194,3.19839640883e-18

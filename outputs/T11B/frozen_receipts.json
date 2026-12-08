@@ -1,0 +1,35 @@
+{
+  "T01": {
+    "manifest_sha256": "379c46c355daa88efa2a8672ffe9c84eb257e5941975dff023c0c7c009ffe775",
+    "n_files": 19
+  },
+  "T01_sidecar_sha256": "91adae63944389711a80fe52650ec47f4ae5a8330a495726eee209e698fa579a",
+  "T02": {
+    "manifest_sha256": "cf2db7a5ec814cf52569fd84e4924473f98d91ceb65de2e243dec48aa75178c4",
+    "n_files": 12
+  },
+  "T03": {
+    "manifest_sha256": "e822ef4277bc437b63f180704cb6f05502b8f290d6b3847b83872b2502bc0706",
+    "n_files": 11
+  },
+  "T04": {
+    "manifest_sha256": "0df8f107f572e215fc89e52f49865166d1009deb1ba223c19e80bb92ebe87edb",
+    "n_files": 10
+  },
+  "T04_weights_manifest_sha256": "dee0a2086ffd520e755b63de43231a722bd86b05a2b10571118d25c3fd7c8efe",
+  "T05": {
+    "manifest_sha256": "98e5b05fa003c45059b50ef0408674e7993605110bcb543f9002ead49a727d86",
+    "n_files": 21
+  },
+  "T06": {
+    "manifest_sha256": "388651e5cd17af66df7c158304b14e39366fa234ae112e6f9d7a59a71915c39f",
+    "n_files": 32
+  },
+  "T07": {
+    "manifest_sha256": "411232628e8ef83afe9cfa51fd769822b4e4db683146c21c4f6efc323ce79d66",
+    "n_files": 19
+  },
+  "T07b": "8bbba3c5b8be9c5dab78ab247110a971839529e4164549f9503bdf3e9e1c154d",
+  "T08": "e487cbd3616b2b5c5892bfb6481790cd817986780355cb4470dd3d429f763a97",
+  "T11A": "78eb3227f682bc6ddb8545d4d8431e50c34c6e97baede64bf420079b4d0c5158"
+}
