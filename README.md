@@ -35,7 +35,7 @@ Use the protocol and amendments in `plan/` and the configurations in `configs/` 
 
    The original T14 launcher requires additional frozen inputs and manifest members that are not distributed here. Do not bypass those integrity gates.
 4. Run only synthetic tests that do not depend on omitted files, using the dependencies documented by the project. For a complete rerun, obtain the original data, rebuild the required inputs and environments using the protocol, and apply the frozen analysis and split definitions. Do not reopen a sealed test partition as a convenience for reproducing aggregate analyses.
-5. The figure-generation script is provided for inspection and rerunning with its required local aggregate inputs; some inputs may be omitted. Published figures are included separately. The partial repository is not a standalone end-to-end executable replication bundle.
+5. `outputs/T06/` holds the aggregate tables and figure data behind Tables I-II and Figs. 1-2; `manuscript_jbhi/make_figures.py` reads these data, and Fig. 2 additionally uses T13 values written in the script. Run `python manuscript_jbhi/make_figures.py` from the repository root to regenerate both figures. The partial repository is not a standalone end-to-end executable replication bundle.
 
 ## Licence
 
